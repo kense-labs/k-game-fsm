@@ -1,4 +1,4 @@
-namespace core;
+namespace game_fsm_core;
 
 import std;
 

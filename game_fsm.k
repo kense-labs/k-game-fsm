@@ -1,7 +1,7 @@
 namespace game_fsm;
 
 import std;
-import .internal.core;
+import .internal.game_fsm_core;
 
 struct Fsm {
     state: i64 = 0,
@@ -26,7 +26,7 @@ fn transition(fsm: Fsm&, event: i64) -> TransitionResult {
     if event < 0 || event > 2 {
         return TransitionResult { ok: false, rc: 1, .. };
     }
-    let next_s = core::lookup_next(fsm.state, event);
+    let next_s = game_fsm_core::lookup_next(fsm.state, event);
     if next_s < 0 {
         return TransitionResult { ok: false, rc: 2, .. };
     }
