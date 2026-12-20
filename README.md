@@ -1,6 +1,6 @@
 # k-game-fsm
 
-K1532 · 有限状态机 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1532 · 有限状态机 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 纯 K 有限状态机(FSM)确定性迁移引擎，依据事件转移表验证并推进状态，拒绝未定义事件且不破坏当前状态。
 
@@ -11,7 +11,7 @@ K1532 · 有限状态机 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import game_fsm;`：
 
 ```sh
-k add kense-labs/k-game-fsm --version "^0.1.0"
+k add kense-labs/k-game-fsm --version "^0.1.1"
 k lock
 k audit
 ```
