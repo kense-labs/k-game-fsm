@@ -15,14 +15,14 @@ struct TransitionResult {
     steps: i64  = 0,
 }
 
-fn fsm_diagnostic(rc: i64) -> const u8[:] {
+inline fn fsm_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_event_code"; }
     if rc == 2 { return "undefined_fsm_transition"; }
     return "unknown_error";
 }
 
-fn transition(fsm: Fsm&, event: i64) -> TransitionResult {
+inline fn transition(fsm: Fsm&, event: i64) -> TransitionResult {
     if event < 0 || event > 2 {
         return TransitionResult { ok: false, rc: 1, .. };
     }
